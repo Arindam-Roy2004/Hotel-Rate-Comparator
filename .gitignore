@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+!env.example
+*.log
+.DS_Store
+coverage/
+
+# Deployment and VPS setup: kept on this machine and the server, never pushed.
+/deploy/
+backend/Dockerfile
+backend/.dockerignore
